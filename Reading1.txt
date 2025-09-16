@@ -1,0 +1,16 @@
+https://medium.com/airbnb-engineering/personal-data-classification-2d816d8ea516
+
+Personal Data Classification - Airbnb
+
+There are there pillars to classification: 
+
+Catalog: 
+It involes building a dynamic, accurate and scalable system of finfing all data assests and organizing the inventory. 
+
+
+Detection: 
+Using their Data Protection Platform to identify personal data with global security. 
+They would scan personal data using metadata and content, validate the data matching, reduce noise through thersholding. 
+
+Reconciliation: 
+Not every data is correct, sometimes there is a need for someone to verify the classification that is done by the system.
